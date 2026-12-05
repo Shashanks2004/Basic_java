@@ -19,7 +19,7 @@ class Student
 		s2.id=17;
 		s2.name="DEF";
 		s2.age=22;
-		s2.email="def@gmail.com";
+		s2.email="def@gma  il.com";
 		s2.course="Python Full stack";
 		System.out.println("id is : "+s2.id);
 		System.out.println("name is : "+s2.name);
