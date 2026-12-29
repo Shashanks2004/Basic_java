@@ -40,7 +40,7 @@ public class TreeStudent {
 		t.add(new Student(112,"Arjun","JFS"));
 		
 		for(Student s : t) {
-			System.out.println(s\);
+			System.out.println(s);
 		}
 	}
 }
